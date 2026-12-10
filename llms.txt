@@ -1,0 +1,19 @@
+# stable-checkout-ab-python
+
+> A typed Python checkout workflow with deterministic A/B assignment and shared Infrai identity reads.
+
+## What this repository proves
+
+User outcome: A compact typed checkout workflow that keeps each shopper in a deterministic experiment bucket.
+Use case: ecommerce-ab-testing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient`
+
+Infrai capabilities used: auth.user.get, flags.get_value
+Runnable entry points: see README.md
+Verification sources: `test_checkout_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
